@@ -3,13 +3,14 @@ import {useState,useEffect} from 'react'
 import {Menu,X,Phone,Sun,ArrowRight,Star,MapPin,ShieldCheck,PackageCheck,HeartHandshake,Headset,MessageCircle,CheckCircle2} from 'lucide-react'
 const WA=(m)=>'https://wa.me/2348149291768?text='+encodeURIComponent(m)
 const TEL='tel:+2348149291768'
-const services=['Solar Panel Installation','Solar Power System Solutions','Solar Equipment Supply','Solar System Maintenance','Solar Energy Consultation']
+const services=['Solar Panel Installation','Solar Power System Solutions','Solar Equipment Supply','Solar System Maintenance','Solar Energy Consultation','Electricity Maintenance']
 const products=[
  {n:'Solar Panels',img:'https://images.unsplash.com/photo-1502920917128-1aa500764cbd?q=80&w=1200&auto=format&fit=crop',d:'Quality panels for homes and businesses.'},
  {n:'Solar Inverters',img:'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=1200&auto=format&fit=crop',d:'Reliable inverters for steady power.'},
  {n:'Solar Batteries',img:'https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=1200&auto=format&fit=crop',d:'Battery options for energy storage.'},
  {n:'Charge Controllers',img:'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1200&auto=format&fit=crop',d:'Controllers to protect your system.'},
  {n:'Solar Accessories',img:'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1200&auto=format&fit=crop',d:'Accessories for complete installations.'},
+ {n:'Electrical Product Manufacturing',img:'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=1200&auto=format&fit=crop',d:'Electrical products manufactured for homes and businesses.'},
 ]
 const reviews=[
  {n:'Iweho Ifeoma',t:'Trusted, reliable and dependable. With a good working relationship and excellent customer care services.'},
